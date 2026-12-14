@@ -1,25 +1,27 @@
 /* Add CSS Styling */
-/*
+
 .A {
-    background-color: red;
+    background-color: lightcoral;
+    font-family: Verdana, "DejaVu Sans" sans-serif;
+
 }
 
-.But_Cooler {
-    font-size: 32px;
+.B {
+    font-size: 24px;
 }
 
 #No2 {
     color: blue;
-    font-size: 48px;
+    font-size: 36px;
 }
 
 #No4 {
-    background-color: green;
-    font-size: 32px;
+    background-color: lightgreen;
+    font-size: 24px;
     font-weight: bold;
 }
-*/
 
+/*
 .A {
   background-color: rgb(255, 167, 167);
   font-family: Verdana, "DejaVu Sans", sans-serif;
@@ -42,8 +44,9 @@
     in the HTML file share the same font size, we reused
     the 'adjust-font-size' class above to help reduce
     duplicate code.
-*/
+
 #No4 {
   background-color: hsl(120, 100%, 75%);
   font-weight: bold;
 }
+*/
